@@ -5,27 +5,27 @@
 <br/>
 
 <!-- DYNAMIC GITHUB BADGES -->
-![GitHub Stars](https://img.shields.io/github/stars/191Avi/Novasolar_ai?style=social)
-![GitHub Forks](https://img.shields.io/github/forks/191Avi/Novasolar_ai?style=social)
-![GitHub Watchers](https://img.shields.io/github/watchers/191Avi/Novasolar_ai?style=social)
+![GitHub Stars](https://img.shields.io/github/stars/Avijit303/Novasolar_ai?style=social)
+![GitHub Forks](https://img.shields.io/github/forks/Avijit303/Novasolar_ai?style=social)
+![GitHub Watchers](https://img.shields.io/github/watchers/Avijit303/Novasolar_ai?style=social)
 
-![GitHub Last Commit](https://img.shields.io/github/last-commit/191Avi/Novasolar_ai?style=flat-square&color=brightgreen&label=Last%20Commit)
-![GitHub Issues](https://img.shields.io/github/issues/191Avi/Novasolar_ai?style=flat-square&color=orange)
-![GitHub Pull Requests](https://img.shields.io/github/issues-pr/191Avi/Novasolar_ai?style=flat-square&color=blue)
-![Repo Size](https://img.shields.io/github/repo-size/191Avi/Novasolar_ai?style=flat-square&color=informational)
-![Top Language](https://img.shields.io/github/languages/top/191Avi/Novasolar_ai?style=flat-square)
-![License](https://img.shields.io/github/license/191Avi/Novasolar_ai?style=flat-square&color=green)
+![GitHub Last Commit](https://img.shields.io/github/last-commit/Avijit303/Novasolar_ai?style=flat-square&color=brightgreen&label=Last%20Commit)
+![GitHub Issues](https://img.shields.io/github/issues/Avijit303/Novasolar_ai?style=flat-square&color=orange)
+![GitHub Pull Requests](https://img.shields.io/github/issues-pr/Avijit303/Novasolar_ai?style=flat-square&color=blue)
+![Repo Size](https://img.shields.io/github/repo-size/Avijit303/Novasolar_ai?style=flat-square&color=informational)
+![Top Language](https://img.shields.io/github/languages/top/Avijit303/Novasolar_ai?style=flat-square)
+![License](https://img.shields.io/github/license/Avijit303/Novasolar_ai?style=flat-square&color=green)
 
-[![Status](https://img.shields.io/badge/Status-Active%20Research-brightgreen?style=for-the-badge&logo=atom&logoColor=white)](https://github.com/191Avi/Novasolar_ai)
-[![Stage](https://img.shields.io/badge/Stage-R%26D%20%7C%20Prototype-orange?style=for-the-badge&logo=flask)](https://github.com/191Avi/Novasolar_ai)
+[![Status](https://img.shields.io/badge/Status-Active%20Research-brightgreen?style=for-the-badge&logo=atom&logoColor=white)](https://github.com/Avijit303/Novasolar_ai)
+[![Stage](https://img.shields.io/badge/Stage-R%26D%20%7C%20Prototype-orange?style=for-the-badge&logo=flask)](https://github.com/Avijit303/Novasolar_ai)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
-[![Made With](https://img.shields.io/badge/Made%20With-Python%20%7C%20AI-blueviolet?style=for-the-badge&logo=python)](https://github.com/191Avi/Novasolar_ai)
+[![Made With](https://img.shields.io/badge/Made%20With-Python%20%7C%20AI-blueviolet?style=for-the-badge&logo=python)](https://github.com/Avijit303/Novasolar_ai)
 
 <br/>
 
 > **"Harnessing the sun's intelligence — forecasting a sustainable future with AI."**
 >
-> **[🌐 Live Demo](https://191avi.github.io/Novasolar_ai/) • [📖 Docs](#-documentation) • [🤝 Contribute](CONTRIBUTING.md) • [📬 Contact](mailto:avijitsahaa236@gmail.com)**
+> **[🌐 Live Demo](https://Avijit303.github.io/Novasolar_ai/) • [📖 Docs](#-documentation) • [🤝 Contribute](CONTRIBUTING.md) • [📬 Contact](mailto:apusahaavijit@gmail.com)**
 >
 > </div>
 
@@ -46,9 +46,9 @@ Built at the intersection of **machine learning**, **renewable energy**, and **I
 ### 🌞 AI Forecasting Dashboard
 > *Real-time solar energy output prediction powered by LSTM deep learning*
 >
-> ![NovaSolar AI Platform](https://191avi.github.io/Novasolar_ai/preview.png)
+> ![NovaSolar AI Platform](https://Avijit303.github.io/Novasolar_ai/preview.png)
 >
-> **👉 [Try the Live Platform →](https://191avi.github.io/Novasolar_ai/)**
+> **👉 [Try the Live Platform →](https://Avijit303.github.io/Novasolar_ai/)**
 >
 > </div>
 
@@ -216,7 +216,7 @@ We welcome contributions from developers, researchers, and energy enthusiasts! N
 
 ```bash
 # Quick contribution workflow
-git fork https://github.com/191Avi/Novasolar_ai
+git fork https://github.com/Avijit303/Novasolar_ai
 git checkout -b feature/your-amazing-feature
 git commit -m "feat: add amazing feature"
 git push origin feature/your-amazing-feature
@@ -225,8 +225,8 @@ git push origin feature/your-amazing-feature
 
 ### 🙌 Contributors
 
-<a href="https://github.com/191Avi/Novasolar_ai/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=191Avi/Novasolar_ai" />
+<a href="https://github.com/Avijit303/Novasolar_ai/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=Avijit303/Novasolar_ai" />
 </a>a>
 
 ---
@@ -244,14 +244,14 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 <!-- Trendshift badge — will activate once repo appears on GitHub Trending -->
 <!-- Submit at https://trendshift.io after reaching 20+ stars! -->
 
-[![GitHub Profile](https://img.shields.io/badge/GitHub-191Avi-181717?style=for-the-badge&logo=github)](https://github.com/191Avi)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-Avijit303-181717?style=for-the-badge&logo=github)](https://github.com/Avijit303)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Avijit%20Saha%20Apu-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/avijitsahaapu)
-[![Portfolio](https://img.shields.io/badge/Portfolio-NovaSolar%20AI-FF6B35?style=for-the-badge&logo=google-chrome)](https://191avi.github.io/Novasolar_ai/)
-[![Email](https://img.shields.io/badge/Email-avijitsahaa236%40gmail.com-EA4335?style=for-the-badge&logo=gmail)](mailto:avijitsahaa236@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-NovaSolar%20AI-FF6B35?style=for-the-badge&logo=google-chrome)](https://Avijit303.github.io/Novasolar_ai/)
+[![Email](https://img.shields.io/badge/Email-apusahaavijit%40gmail.com-EA4335?style=for-the-badge&logo=gmail)](mailto:apusahaavijit@gmail.com)
 
-![GitHub contributors](https://img.shields.io/github/contributors/191Avi/Novasolar_ai?style=flat-square&color=blueviolet)
-![GitHub commit activity](https://img.shields.io/github/commit-activity/m/191Avi/Novasolar_ai?style=flat-square&color=brightgreen&label=Commits%2FMonth)
-![GitHub Created At](https://img.shields.io/github/created-at/191Avi/Novasolar_ai?style=flat-square&label=Project%20Started)
+![GitHub contributors](https://img.shields.io/github/contributors/Avijit303/Novasolar_ai?style=flat-square&color=blueviolet)
+![GitHub commit activity](https://img.shields.io/github/commit-activity/m/Avijit303/Novasolar_ai?style=flat-square&color=brightgreen&label=Commits%2FMonth)
+![GitHub Created At](https://img.shields.io/github/created-at/Avijit303/Novasolar_ai?style=flat-square&label=Project%20Started)
 
 </div>
 
