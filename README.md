@@ -14,11 +14,8 @@
 ![GitHub Pull Requests](https://img.shields.io/github/issues-pr/Avijit303/Novasolar_ai?style=flat-square&color=blue)
 ![Repo Size](https://img.shields.io/github/repo-size/Avijit303/Novasolar_ai?style=flat-square&color=informational)
 ![Top Language](https://img.shields.io/github/languages/top/Avijit303/Novasolar_ai?style=flat-square)
-![License](https://img.shields.io/github/license/Avijit303/Novasolar_ai?style=flat-square&color=green)
-
 [![Status](https://img.shields.io/badge/Status-Active%20Research-brightgreen?style=for-the-badge&logo=atom&logoColor=white)](https://github.com/Avijit303/Novasolar_ai)
 [![Stage](https://img.shields.io/badge/Stage-R%26D%20%7C%20Prototype-orange?style=for-the-badge&logo=flask)](https://github.com/Avijit303/Novasolar_ai)
-[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 [![Made With](https://img.shields.io/badge/Made%20With-Python%20%7C%20AI-blueviolet?style=for-the-badge&logo=python)](https://github.com/Avijit303/Novasolar_ai)
 
 <br/>
@@ -58,12 +55,12 @@ Built at the intersection of **machine learning**, **renewable energy**, and **I
 
 | Feature | Description | Status |
 |---------|-------------|--------|
-| 🔮 **AI Forecasting** | LSTM deep learning models predicting solar energy output with 94%+ accuracy | 🟢 Active |
-| 🛠️ **Predictive Maintenance** | Fault detection & anomaly recognition for solar panels before failures occur | 🟡 In Progress |
-| 📡 **IoT Integration** | Real-time sensor data pipelines from physical solar devices | 🟡 In Progress |
-| 📊 **Smart Dashboard** | Live monitoring & AI-driven recommendations UI | 🔵 Planned |
-| 🔐 **Cybersecurity Layer** | Secure data transmission & device authentication | 🔵 Planned |
-| 💰 **Energy Monetization** | Smart contracts for peer-to-peer solar energy trading | 🔵 Planned |
+| 🔮 **AI Forecasting Prototype** | LSTM notebook for a 24-hour forecast from 48 hours of synthetic inputs | 🟢 Demonstrated |
+| 🛠️ **Predictive Maintenance** | Conceptual fault detection and anomaly recognition for solar panels | 🟡 In Progress |
+| 📡 **IoT Integration** | Data pipeline design and integration approach for physical solar devices | 🟡 In Progress |
+| 📊 **Static Demo Dashboard** | Responsive HTML presentation of the project vision and research roadmap | 🟢 Available |
+| 🔐 **Cybersecurity Layer** | Secure data transmission and device authentication design | 🔵 Planned |
+| 💰 **Energy Monetization** | Peer-to-peer trading concept for future development | 🔵 Planned |
 | 📝 **Research Publication** | Academic thesis & conference paper submission | 🟡 In Progress |
 
 ---
@@ -88,15 +85,18 @@ Built at the intersection of **machine learning**, **renewable energy**, and **I
 
 ## 📈 Model Performance
 
+> The current notebook is a reproducible research prototype. Its data and reported metrics are generated from a synthetic dataset and must not be interpreted as production or field-validation results.
+
 <div align="center">
 
-| Metric | Value |
-|--------|-------|
-| Forecast Accuracy | **94.2%** |
-| MAE (Mean Absolute Error) | **0.031 kWh** |
-| RMSE | **0.047 kWh** |
-| Training Data | **5 years solar irradiance** |
-| Prediction Window | **24-hour ahead forecast** |
+| Experiment setting | Current notebook value |
+|--------------------|------------------------|
+| Input window | **48 hours** |
+| Prediction window | **24 hours** |
+| Input features | **Irradiance, temperature, humidity, wind speed, power** |
+| Training data | **730 days of synthetic hourly data** |
+| Architecture | **LSTM(128) → LSTM(64) → LSTM(32) → Dense(24)** |
+| Evaluation | **Held-out test set, MAE, RMSE, and R²** |
 
 </div>
 
@@ -134,35 +134,51 @@ Built at the intersection of **machine learning**, **renewable energy**, and **I
 
 ## 🚀 Quick Start
 
-### Prerequisites
-```bash
-Python 3.9+
-pip or conda
-Git
-```
+### View the static demo
 
-### Installation
+No build system or package installation is required for the website.
 
 ```bash
-# 1. Clone the repository
-git clone https://github.com/191Avi/Novasolar_ai.git
+git clone https://github.com/Avijit303/Novasolar_ai.git
 cd Novasolar_ai
 
-# 2. Create virtual environment
-python -m venv venv
-source venv/bin/activate  # Windows: venv\Scripts\activate
+# macOS/Linux
+python3 -m http.server 8000
 
-# 3. Install dependencies
-pip install -r requirements.txt
-
-# 4. Run the application
-python app.py
+# Windows
+py -m http.server 8000
 ```
 
-### Open in Browser
+Open [http://localhost:8000](http://localhost:8000) in your browser.
+
+### Run the forecasting notebook
+
+Requirements:
+
+- Python 3.9 or newer
+- Jupyter Notebook or JupyterLab
+- TensorFlow, Pandas, NumPy, Matplotlib, Seaborn, and scikit-learn
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate  # Windows: .venv\Scripts\activate
+python -m pip install jupyter tensorflow pandas numpy matplotlib seaborn scikit-learn
+jupyter notebook notebooks/01_LSTM_Solar_Forecasting.ipynb
 ```
-http://localhost:8000
-```
+
+The notebook generates its own synthetic dataset, trains the LSTM model, and exports the saved model and scaler configuration to a local `models/` directory.
+
+---
+
+## 📁 Repository Structure
+
+| Path | Purpose |
+|------|---------|
+| `index.html` | Main static NovaSolar AI website |
+| `NovaSolarAI_website_fixed (1).html` | Alternate preserved copy of the website |
+| `policy.html` | NovaSolar AI workplace policy page |
+| `notebooks/01_LSTM_Solar_Forecasting.ipynb` | LSTM forecasting research prototype |
+| `CONTRIBUTING.md` | Contribution workflow and coding guidance |
 
 ---
 
@@ -227,13 +243,13 @@ git push origin feature/your-amazing-feature
 
 <a href="https://github.com/Avijit303/Novasolar_ai/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=Avijit303/Novasolar_ai" />
-</a>a>
+</a>
 
 ---
 
 ## 📄 License
 
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+A license file has not yet been added to this repository. License terms therefore need to be confirmed by the maintainer before reuse or redistribution.
 
 ---
 
