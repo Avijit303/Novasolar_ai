@@ -482,6 +482,98 @@
     background: var(--bg3);
   }
 
+  /* LIVE FORECAST */
+  .forecast {
+    padding: 8rem 4rem;
+    background: linear-gradient(180deg, var(--bg3) 0%, var(--bg2) 100%);
+  }
+  .forecast-panel {
+    max-width: 1100px;
+    margin: 0 auto;
+    border: 1px solid var(--card-border);
+    background: rgba(255,179,0,0.025);
+    border-radius: 6px;
+    padding: 2rem;
+  }
+  .forecast-controls {
+    display: grid;
+    grid-template-columns: 1fr 160px auto;
+    gap: 0.8rem;
+  }
+  .forecast-controls input,
+  .forecast-controls button {
+    min-height: 48px;
+    border-radius: 3px;
+  }
+  .forecast-controls input {
+    width: 100%;
+    border: 1px solid rgba(255,255,255,0.16);
+    background: var(--bg);
+    color: var(--text);
+    padding: 0 1rem;
+  }
+  .forecast-controls input:focus { outline: 1px solid var(--sun); border-color: var(--sun); }
+  .forecast-controls button { border: 0; cursor: pointer; }
+  .forecast-source {
+    min-height: 1.5rem;
+    color: var(--text-dim);
+    font-size: 0.78rem;
+    margin-top: 1rem;
+  }
+  .forecast-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0,1fr));
+    gap: 1rem;
+    margin: 1.5rem 0;
+  }
+  .forecast-metric {
+    border: 1px solid rgba(255,179,0,0.12);
+    background: var(--bg);
+    padding: 1.2rem;
+  }
+  .forecast-metric strong {
+    display: block;
+    color: var(--sun);
+    font-family: 'Orbitron', monospace;
+    font-size: 1.25rem;
+  }
+  .forecast-metric span { color: var(--text-dim); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; }
+  .forecast-chart {
+    min-height: 240px;
+    display: flex;
+    align-items: flex-end;
+    gap: 3px;
+    border-left: 1px solid rgba(255,255,255,0.12);
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+    padding: 1rem 0.5rem 0;
+  }
+  .forecast-bar {
+    flex: 1;
+    min-width: 4px;
+    background: linear-gradient(180deg, var(--sun), var(--sun-dim));
+    border-radius: 2px 2px 0 0;
+    position: relative;
+  }
+  .forecast-bar:hover::after {
+    content: attr(data-label);
+    position: absolute;
+    bottom: calc(100% + 8px);
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    background: #000;
+    color: var(--text);
+    border: 1px solid var(--card-border);
+    padding: 0.35rem 0.45rem;
+    font-size: 0.68rem;
+  }
+  .forecast-disclaimer {
+    margin-top: 1rem;
+    color: var(--text-dim);
+    font-size: 0.75rem;
+    line-height: 1.6;
+  }
+
   .roadmap-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -703,6 +795,10 @@
     nav { padding: 1rem 1.5rem; }
     .nav-links { display: none; }
     .features, .how, .research, .roadmap, .team, .cta { padding: 5rem 1.5rem; }
+    .forecast { padding: 5rem 1.5rem; }
+    .forecast-panel { padding: 1.2rem; }
+    .forecast-controls { grid-template-columns: 1fr; }
+    .forecast-metrics { grid-template-columns: repeat(2, minmax(0,1fr)); }
     footer { padding: 2rem 1.5rem; flex-direction: column; text-align: center; }
     .hero-stats { gap: 2rem; }
     .founder-card { padding: 2rem 1.5rem; }
@@ -721,11 +817,12 @@
   <a class="nav-logo" href="#">NOVA<span>SOLAR</span> AI</a>
   <ul class="nav-links">
     <li><a href="#features">Features</a></li>
+    <li><a href="#forecast">Live Forecast</a></li>
     <li><a href="#how">How It Works</a></li>
     <li><a href="#research">Research</a></li>
     <li><a href="#roadmap">Roadmap</a></li>
     <li><a href="#team">Team</a></li>
-    <li><a href="https://github.com/191Avi/Novasolar_ai" target="_blank" class="nav-cta">GitHub</a></li>
+    <li><a href="https://github.com/Avijit303/Novasolar_ai" target="_blank" class="nav-cta">GitHub</a></li>
   </ul>
 </nav>
 
@@ -740,10 +837,10 @@
       <span class="solar">Solar</span> is <span class="ai-text">Intelligent</span>
     </h1>
     <p class="hero-sub">
-      NovaSolar AI combines deep learning, IoT, and real-time data to optimize solar energy generation, predict output, and enable predictive maintenance — globally.
-    </p>
+        NovaSolar AI is a research platform exploring solar weather forecasts, photovoltaic yield estimates, and data-driven maintenance workflows.
+      </p>
     <div class="hero-buttons">
-      <a href="https://github.com/191Avi/Novasolar_ai" target="_blank" class="btn-primary">Explore on GitHub</a>
+      <a href="https://github.com/Avijit303/Novasolar_ai" target="_blank" class="btn-primary">Explore on GitHub</a>
       <a href="#features" class="btn-secondary">Discover Features</a>
     </div>
     <div class="hero-stats">
@@ -783,7 +880,7 @@
     <div class="feature-card">
       <span class="feature-icon">🔮</span>
       <div class="feature-title">AI Forecasting Engine</div>
-      <p class="feature-desc">Deep learning models (LSTM, Transformers) predict solar irradiance and energy output at hourly, daily, and weekly horizons with weather-adaptive accuracy.</p>
+      <p class="feature-desc">Research models such as LSTM and Transformers explore irradiance and energy forecasting at multiple horizons; validation remains in progress.</p>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🛠️</span>
@@ -793,17 +890,17 @@
     <div class="feature-card">
       <span class="feature-icon">📡</span>
       <div class="feature-title">IoT Data Pipeline</div>
-      <p class="feature-desc">Automated real-time data ingestion from solar sensors and weather APIs, with preprocessing and feature engineering built in.</p>
+      <p class="feature-desc">Automated data ingestion is being developed for solar sensors and weather APIs, with cleaning and feature engineering in the research pipeline.</p>
     </div>
     <div class="feature-card">
       <span class="feature-icon">📊</span>
       <div class="feature-title">Smart Dashboard</div>
-      <p class="feature-desc">Live monitoring of panel performance, AI-generated recommendations, historical trends, and energy yield optimization — all in one interface.</p>
+      <p class="feature-desc">The live weather view provides hourly radiation and a clearly disclosed PV yield estimate; field monitoring is not yet integrated.</p>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🚨</span>
       <div class="feature-title">Anomaly Detection</div>
-      <p class="feature-desc">Real-time identification of unexpected generation drops, equipment faults, and environmental anomalies with intelligent alerting.</p>
+      <p class="feature-desc">Research into unexpected generation drops, equipment faults, and environmental anomalies is planned for future model validation.</p>
     </div>
     <div class="feature-card">
       <span class="feature-icon">🌍</span>
@@ -826,7 +923,7 @@
       <div class="step-num">01</div>
       <div class="step-content">
         <div class="step-title">Data Collection</div>
-        <p class="step-desc">Real-time data streams from IoT sensors, weather stations, and satellite sources (NASA POWER, PVGIS, OpenWeatherMap) are ingested continuously.</p>
+        <p class="step-desc">Research data sources include IoT sensors, weather stations, NASA POWER, PVGIS, and Open-Meteo; live ingestion integration is in development.</p>
       </div>
     </div>
     <div class="step">
@@ -893,6 +990,34 @@
       <div class="research-status status-planning">🔵 Planning</div>
       <div class="research-title">IoT + AI Real-Time Integration Study</div>
     </div>
+  </div>
+</section>
+
+<!-- LIVE FORECAST -->
+<section class="forecast" id="forecast">
+  <div class="section-header">
+    <div class="section-tag">Live Weather Intelligence</div>
+    <h2 class="section-title">Solar Yield Forecast</h2>
+    <div class="divider"></div>
+    <p class="section-desc">Fetch real forecast weather for a location and estimate photovoltaic output using an explicit, adjustable model.</p>
+  </div>
+  <div class="forecast-panel">
+    <div class="forecast-controls">
+      <input id="forecast-location" type="text" value="Kolkata, West Bengal" aria-label="Location"/>
+      <input id="forecast-capacity" type="number" value="5" min="0.1" max="1000" step="0.1" aria-label="PV capacity in kilowatts"/>
+      <button id="forecast-run" class="btn-primary" type="button">Get Live Forecast</button>
+    </div>
+    <div id="forecast-source" class="forecast-source" aria-live="polite">Ready.</div>
+    <div class="forecast-metrics">
+      <div class="forecast-metric"><strong id="forecast-peak">-- kW</strong><span>Peak estimate</span></div>
+      <div class="forecast-metric"><strong id="forecast-tomorrow">-- kWh</strong><span>Next 24 hours</span></div>
+      <div class="forecast-metric"><strong id="forecast-radiation">-- kWh/m²</strong><span>Next 24h radiation</span></div>
+      <div class="forecast-metric"><strong id="forecast-updated">--</strong><span>Data refresh</span></div>
+    </div>
+    <div id="forecast-chart" class="forecast-chart" aria-label="Hourly photovoltaic output estimate"></div>
+    <p class="forecast-disclaimer">
+      Uses real hourly forecast data from Open-Meteo. Power estimates are a simplified PV model (GHI, temperature coefficient, and system efficiency), not validated field measurements or AI model predictions.
+    </p>
   </div>
 </section>
 
@@ -968,11 +1093,11 @@
     <div class="founder-avatar">A</div>
     <div class="founder-name">Avijit Saha Apu</div>
     <div class="founder-role">Founder & Lead AI Developer</div>
-    <p class="founder-bio">Building the world's first autonomous AI platform for global solar optimization, protection, and monetization. Researcher, developer, and renewable energy advocate.</p>
+    <p class="founder-bio">Building an open, evidence-based solar forecasting research platform. Researcher, developer, and renewable energy advocate.</p>
     <br/>
     <a href="https://www.linkedin.com/in/avijitsahaapu" target="_blank" style="color:var(--sun);font-size:0.8rem;text-decoration:none;letter-spacing:0.1em;">LinkedIn →</a>
     &nbsp;&nbsp;
-    <a href="https://github.com/191Avi" target="_blank" style="color:var(--text-dim);font-size:0.8rem;text-decoration:none;letter-spacing:0.1em;">GitHub →</a>
+    <a href="https://github.com/Avijit303" target="_blank" style="color:var(--text-dim);font-size:0.8rem;text-decoration:none;letter-spacing:0.1em;">GitHub →</a>
   </div>
 </section>
 
@@ -982,7 +1107,7 @@
   <h2 class="cta-title">Join the Solar <span style="color:var(--sun)">Revolution</span></h2>
   <p class="cta-sub">Star the project, contribute research, or collaborate on the future of intelligent energy.</p>
   <div class="cta-buttons">
-    <a href="https://github.com/191Avi/Novasolar_ai" target="_blank" class="btn-primary">⭐ Star on GitHub</a>
+    <a href="https://github.com/Avijit303/Novasolar_ai" target="_blank" class="btn-primary">⭐ Star on GitHub</a>
     <a href="mailto:avijitsahaa236@gmail.com" class="btn-secondary">Get In Touch</a>
   </div>
 </section>
@@ -991,13 +1116,14 @@
 <footer>
   <div class="footer-logo">NOVASOLAR AI</div>
   <div class="footer-links">
-    <a href="https://github.com/191Avi/Novasolar_ai" target="_blank">GitHub</a>
+    <a href="https://github.com/Avijit303/Novasolar_ai" target="_blank">GitHub</a>
     <a href="https://www.linkedin.com/in/avijitsahaapu" target="_blank">LinkedIn</a>
     <a href="mailto:avijitsahaa236@gmail.com">Contact</a>
   </div>
   <div class="footer-copy">© 2026 NovaSolar AI · Built by Avijit Saha Apu</div>
 </footer>
 
+<script src="assets/js/solar-forecast.js"></script>
 <script>
   // Cursor
   const cursor = document.getElementById('cursor');

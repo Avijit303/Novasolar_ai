@@ -30,7 +30,7 @@
 
 ## 🌟 What is NovaSolar AI?
 
-**NovaSolar AI** is the world's first autonomous AI platform for global solar energy optimization, protection, and monetization. It combines **deep learning**, **IoT sensor pipelines**, and **real-time data** to make solar power smarter, more efficient, and more reliable.
+**NovaSolar AI** is an open solar-energy research project exploring forecasting, photovoltaic yield estimation, and predictive maintenance. The repository is currently a static research demo plus a synthetic-data LSTM notebook, not a deployed production platform.
 
 Built at the intersection of **machine learning**, **renewable energy**, and **IoT data science** — NovaSolar AI aims to push the boundaries of what's possible in energy management through cutting-edge forecasting models and research-backed methodologies.
 
@@ -41,7 +41,7 @@ Built at the intersection of **machine learning**, **renewable energy**, and **I
 <div align="center">
 
 ### 🌞 AI Forecasting Dashboard
-> *Real-time solar energy output prediction powered by LSTM deep learning*
+> *Live weather-based yield estimates powered by Open-Meteo; LSTM research remains notebook-based*
 >
 > ![NovaSolar AI Platform](https://Avijit303.github.io/Novasolar_ai/preview.png)
 >
@@ -150,6 +150,11 @@ py -m http.server 8000
 ```
 
 Open [http://localhost:8000](http://localhost:8000) in your browser.
+
+The **Live Forecast** section accepts a place name and PV capacity. It resolves the location and
+fetches real hourly weather from [Open-Meteo](https://open-meteo.com/) in the browser. The displayed
+PV output is a transparent estimate based on global horizontal irradiance, temperature, a temperature
+coefficient, and system efficiency. It is not a claim of trained-AI accuracy or field validation.
 
 ### Run the forecasting notebook
 
